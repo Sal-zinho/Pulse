@@ -11,7 +11,7 @@ ManifestDPIAware true
 !include "WinVer.nsh"
 !include "x64.nsh"
 
-!define PULSE_VERSION "1.2.1"
+!define PULSE_VERSION "1.2.2"
 !define REGKEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Pulse.Desktop"
 !define DESKTOP_LINK "$DESKTOP\Pulse.lnk"
 !define MENU_LINK "$SMPROGRAMS\Pulse\Pulse.lnk"
@@ -21,7 +21,9 @@ BrandingText "Pulse ${PULSE_VERSION}"
 OutFile "${OUTPUT}"
 InstallDir "$LOCALAPPDATA\Programs\Pulse"
 InstallDirRegKey HKCU "${REGKEY}" "InstallLocation"
-AllowRootDirInstall false
+; Let the directory page accept a drive root so CheckDestination can
+; normalize it to a safe C:\Pulse-style child folder.
+AllowRootDirInstall true
 ShowInstDetails show
 ShowUninstDetails show
 
@@ -67,8 +69,8 @@ LangString FolderOwned ${LANG_PORTUGUESEBR} "Existe uma instalação do Pulse em
 LangString FolderOwned ${LANG_ENGLISH} "Pulse is installed in a different folder. Uninstall it in Windows Settings before changing the location."
 LangString FileConflict ${LANG_PORTUGUESEBR} "Esta pasta já contém um arquivo com nome usado pelo Pulse. Selecione outra pasta para preservar esses arquivos."
 LangString FileConflict ${LANG_ENGLISH} "This folder contains a file with a name used by Pulse. Select another folder to preserve your files."
-LangString RootFolder ${LANG_PORTUGUESEBR} "Escolha uma pasta dentro da unidade para instalar o Pulse."
-LangString RootFolder ${LANG_ENGLISH} "Choose a folder within the drive to install Pulse."
+LangString InvalidFolder ${LANG_PORTUGUESEBR} "Escolha uma pasta válida em uma unidade local para instalar o Pulse."
+LangString InvalidFolder ${LANG_ENGLISH} "Choose a valid folder on a local drive to install Pulse."
 LangString CopyFailed ${LANG_PORTUGUESEBR} "A instalação não pôde gravar todos os arquivos. Confira a permissão e o espaço disponível e feche o Pulse se estiver em execução."
 LangString CopyFailed ${LANG_ENGLISH} "Setup could not write all files. Check permissions and free space and close Pulse if it is running."
 LangString RecoverFailed ${LANG_PORTUGUESEBR} "Alguns arquivos anteriores ficaram nesta pasta para recuperação:"
@@ -109,10 +111,16 @@ Function CheckDestination
   StrCpy $InstallProblem ""
   GetFullPathName $INSTDIR "$INSTDIR"
   ${GetRoot} "$INSTDIR" $0
-  ${If} $INSTDIR == $0
-  ${OrIf} $INSTDIR == "$0\"
-    StrCpy $InstallProblem "$(RootFolder)"
+  ${If} $0 == ""
+    StrCpy $InstallProblem "$(InvalidFolder)"
     Return
+  ${EndIf}
+  ; A drive root is not a suitable application folder. Keep the user's
+  ; selection, but place Pulse in a predictable child folder automatically.
+  ${If} $INSTDIR == $0
+    StrCpy $INSTDIR "$0\Pulse"
+  ${OrIf} $INSTDIR == "$0\"
+    StrCpy $INSTDIR "$0\Pulse"
   ${EndIf}
   ReadRegStr $PreviousDir HKCU "${REGKEY}" "InstallLocation"
   ${If} $PreviousDir != ""
@@ -395,3 +403,4 @@ Section "Uninstall"
     Abort
   uninstall_complete:
 SectionEnd
+
