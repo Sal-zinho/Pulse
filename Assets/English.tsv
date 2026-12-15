@@ -1,0 +1,612 @@
+Pulse · Desempenho do Windows	Pulse · Windows Performance
+Desempenho do Windows	Windows performance
+Gratuito · Dados locais	Free · Local data
+Tema escuro	Dark theme
+Tema claro	Light theme
+Tema	Theme
+Idioma	Language
+Idioma atualizado.	Language updated.
+Modo administrador	Run as administrator
+Administrador ativo	Administrator mode active
+Visão geral	Overview
+Ajuda	Help
+FERRAMENTAS	TOOLS
+Modo de jogo	Game Mode
+Ajustes	Tweaks
+Memória e limpeza	Memory & cleanup
+Rede e DNS	Network & DNS
+Hardware e BIOS	Hardware & BIOS
+Histórico e reversão	History & restore
+Página atual	Current page
+Monitoramento ativo	Monitoring active
+Preparando o painel…	Preparing the dashboard…
+Processando…	Working…
+A operação falhou.	The operation failed.
+Aguarde o trabalho atual e encerre a sessão de jogo antes de elevar.	Wait for the current operation and end the game session before restarting as administrator.
+Aguarde a operação atual terminar.	Wait for the current operation to finish.
+Sessão encerrada.	Session ended.
+Salvando e revertendo a sessão…	Saving the session and restoring settings…
+Executando a limpeza automática…	Running automatic cleanup…
+Veja o estado do seu PC, acompanhe o consumo e revise os próximos ajustes.	Check your PC’s status, monitor usage and review possible tweaks.
+Processador	Processor
+Memória em uso	Memory in use
+Motor 3D mais ocupado	Busiest 3D engine
+REDE	NETWORK
+DISCO	DISK
+Ping ao gateway	Gateway ping
+Volume do Windows	Windows volume
+Atividade recente	Recent activity
+Passe o cursor ou use as setas para consultar uma amostra.	Hover over the chart or use the arrow keys to inspect a sample.
+Histórico de utilização de CPU e RAM	CPU and RAM usage history
+Use as setas para consultar cada amostra.	Use the arrow keys to see each sample.
+Processos	Processes
+Selecione os processos cujo conjunto de trabalho você quer aparar.	Select the processes whose working sets you want to trim.
+Ordenados por memória residente.	Sorted by resident memory.
+Liberar RAM dos selecionados	Free RAM for selected processes
+Selecione ao menos um processo da lista.	Select at least one process from the list.
+Estado do computador	PC status
+alteração com histórico	recorded change
+alterações com histórico	recorded changes
+O painel contabiliza as alterações feitas pelo Pulso que podem ser restauradas.	This count covers reversible changes recorded by Pulse.
+Abrir histórico	Open history
+Uso agora	Current usage
+Aguardando amostras…	Waiting for samples…
+DNS do adaptador	Adapter DNS
+Carregando…	Loading…
+Consultando o Windows…	Reading from Windows…
+Ações rápidas	Quick actions
+Diagnosticar no PC Boost	Run a PC Boost scan
+Limpar temporários	Clean temporary files
+Testar DNS	Test DNS
+Preparar modo de jogo	Set up Game Mode
+Monitoramento ao vivo	Live monitoring
+DNS IPv4 ativo indisponível.	Active IPv4 DNS is unavailable.
+Abra Hardware e BIOS para consultar o inventário.	Open Hardware & BIOS for the device inventory.
+CPU {0}% · RAM {1}% · ligado há {2} h	CPU {0}% · RAM {1}% · up for {2} h
+Diagnostique as preferências do Windows e aplique os ajustes recomendados em lote.	Scan Windows settings and apply selected recommendations together.
+Diagnóstico deste computador	PC diagnostics
+O diagnóstico lê as configurações atuais do usuário.	The scan reads the current user's settings.
+Rodar diagnóstico	Run scan
+Diagnóstico concluído.	Scan complete.
+Ajustes recomendados	Recommended tweaks
+São aplicados apenas os itens selecionados. Alto desempenho é opcional.	Pulse applies your selected tweaks. The high-performance power plan is optional.
+Reverter PC Boost	Restore PC Boost changes
+Aplicar selecionados	Apply selected tweaks
+PC Boost revertido.	PC Boost changes restored.
+PC Boost cancelado.	PC Boost canceled.
+Incluir plano de alto desempenho?	Include the high-performance power plan?
+Já configurado	Already configured
+Disponível	Available
+Nenhuma mudança nova disponível.	No new changes available.
+{0} alterações aplicadas.	{0} changes applied.
+Aplique um perfil temporário e acompanhe a análise de partidas com pelo menos um minuto.	Apply a temporary profile and review reports for sessions lasting at least one minute.
+Sessão	Session
+Nenhuma sessão ativa.	No active session.
+Jogo em execução	Running game
+Iniciar sessão	Start session
+Abra o jogo, cadastre o executável se necessário e atualize a lista.	Open the game, register its executable if needed, then refresh the list.
+Abra um jogo e atualize a lista. Se ele não aparecer, use Cadastrar executável mais abaixo.	Open a game and refresh the list. If it stays missing, use Register executable below.
+Atualizar lista	Refresh list
+Encerrar e reverter	End session and restore
+Nenhuma alteração de sessão pendente.	No pending session changes.
+Perfil temporário	Temporary profile
+A prioridade do jogo sobe para Acima do normal quando o Windows permite. Ajuste os interruptores e salve o perfil para as próximas partidas. A preferência de GPU vale na próxima abertura do executável.	Pulse raises the game’s priority to Above normal when Windows allows it. Set the switches and save the profile for future sessions. The GPU preference takes effect the next time the game starts.
+Detectar jogos automaticamente	Detect games automatically
+Inicia a sessão quando há um jogo reconhecido em execução.	Starts a session when a recognized game is running.
+A detecção usa a lista do Pulso e os jogos que você cadastrou. Com o Pulso fechado, ela não roda.	Detection uses the built-in list and the games you register. It runs while Pulse is open.
+Medir quadros com PresentMon	Measure frames with PresentMon
+Registra FPS e tempos de quadros quando o Windows permite.	Records FPS and frame times when Windows allows capture.
+A captura pode usar alguns recursos da máquina. O Windows pode exigir o modo administrador ou o grupo Performance Log Users. O resumo fica nesta máquina.	Capture uses some system resources. Windows may require administrator mode or membership in Performance Log Users. Reports stay on this PC.
+Usar plano de alto desempenho	Use the high-performance power plan
+Ativa uma cópia do plano de energia durante a sessão. Requer administrador.	Activates a copy of the power plan for the session. Requires administrator rights.
+Pode elevar temperatura, ruído e gasto de bateria. O Pulso restaura o plano anterior ao encerrar a sessão.	Can increase heat, noise and battery usage. Pulse restores your previous power plan when the session ends.
+Oculta avisos na tela durante o jogo.	Hides on-screen alerts while gaming.
+Lembretes, mensagens e avisos de aplicativos podem ficar menos visíveis durante a sessão.	Reminders, messages and app alerts may be less visible during the session.
+Acelerar início da repetição do teclado	Start key repeat sooner
+Uma tecla mantida pressionada começa a repetir mais cedo.	Held keys begin repeating sooner.
+Isso pode causar letras repetidas quando uma tecla fica pressionada. A latência do primeiro toque não é medida por esta opção.	A held key may produce repeated characters. This option only changes repeat timing after the initial key press.
+A preferência pode pedir novo login para ser adotada pelo Windows.	Windows may pick up the setting the next time you sign in.
+Liberar RAM dos apps de fundo escolhidos	Free RAM for selected background apps
+Solicita ao Windows que reduza a memória residente dos apps selecionados.	Asks Windows to reduce the working sets of selected apps.
+Ao voltar para esses apps, eles podem demorar um pouco mais para recarregar a memória. Prioridade abaixo do normal vale somente para os apps selecionados.	Those apps may take longer to reload when you return to them. Below-normal priority applies only to selected apps.
+Desligue esta opção e salve o perfil. Se houver uma sessão em andamento, use Encerrar e reverter para voltar aos valores registrados.	Turn off this option and save the profile. During an active session, choose End session and restore to return to the recorded settings.
+Nomes de aplicativos de fundo	Background app names
+Apps de fundo separados por vírgula. A prioridade deles é reduzida durante a sessão.	Comma-separated background apps. Pulse lowers their priority during the session.
+Aplicativos de fundo abertos	Running background apps
+Adicionar app à lista	Add app to the list
+Salvar perfil	Save profile
+Perfil salvo.	Profile saved.
+Jogos adicionais	Additional games
+Cadastre um executável para adicioná-lo à detecção automática.	Register a game executable to include it in automatic detection.
+Cadastrar executável	Register executable
+Remover jogos adicionais	Clear additional games
+Análise da partida	Session report
+Os relatórios vão aparecer aqui ao encerrar partidas com duração mínima de um minuto.	Reports appear here after a session lasting at least one minute ends.
+Quadros indisponíveis	Frame data unavailable
+{0} · {1} ajuste(s) temporário(s).{2}	{0} · {1} temporary tweaks.{2}
+Compare o tempo de resposta de 10 provedores. O teste envia consultas DNS IPv4 de exemplo para os servidores abaixo.	Compare response times for 10 providers. The test sends sample IPv4 DNS queries to the servers below.
+Teste de latência DNS	DNS response test
+Mediana de até quatro respostas por provedor. O resultado pode mudar ao longo do dia.	Median of up to four replies per provider. Results can change throughout the day.
+Testar 10 provedores	Test 10 providers
+Consultando os servidores DNS…	Querying DNS servers…
+{0} de {1} provedores responderam.	{0} of {1} providers responded.
+DNS IPv4 do adaptador	Adapter IPv4 DNS
+Salva a configuração anterior, incluindo o modo automático. A alteração se aplica ao adaptador escolhido.	Saves the previous settings, including automatic DNS. The change applies to the selected adapter.
+Adaptador de rede	Network adapter
+Provedor DNS	DNS provider
+Nenhum adaptador IPv4 ativo. Conecte o Wi-Fi ou cabo e reabra a página.	No active IPv4 adapter. Connect Wi-Fi or Ethernet and reopen this page.
+Aplicar DNS	Apply DNS
+Selecione um adaptador e um provedor.	Select an adapter and a provider.
+Restaure o DNS anterior deste adaptador no histórico antes de trocar o provedor.	Restore this adapter's previous DNS settings from History before switching providers.
+O DNS selecionado já está configurado ou o adaptador está indisponível.	The selected DNS is already configured or the adapter is unavailable.
+DNS aplicado em {0}.	DNS applied to {0}.
+Examine temporários, esvazie o cache DNS ou libere RAM dos processos escolhidos.	Review temporary files, flush the DNS cache or free RAM for selected processes.
+Arquivos temporários	Temporary files
+Procura arquivos .tmp e .temp com mais de 7 dias na pasta temporária do usuário.	Finds .tmp and .temp files older than seven days in the current user's temporary folder.
+Ver arquivos elegíveis	Find eligible files
+Mover para quarentena	Move to quarantine
+Limpar cache DNS	Flush DNS cache
+Cache do resolvedor DNS limpo.	DNS cache flushed.
+Esvaziar quarentena	Empty quarantine
+Esvaziar a quarentena?	Empty the quarantine?
+Excluir definitivamente	Permanently delete
+Quarentena preservada.	Quarantined files kept.
+Limpeza automática	Automatic cleanup
+Funciona enquanto o Pulso estiver aberto e adia a limpeza durante jogos reconhecidos.	Runs while Pulse is open and postpones cleanup when a recognized game is running.
+Executar em intervalos	Run on a schedule
+Ativar limpeza automática	Enable automatic cleanup
+Move os temporários elegíveis para a quarentena. A exclusão definitiva é uma ação manual.	Moves eligible temporary files to quarantine. Permanent deletion requires a separate action.
+Os arquivos são movidos para a área de quarentena e podem deixar de aparecer na pasta temporária.	Files move to quarantine and may disappear from the temporary folder.
+Abra Histórico e reversão e escolha Restaurar quarentena.	Open History & restore and choose Restore quarantine.
+Intervalo em minutos	Interval in minutes
+Salvar	Save
+Próxima limpeza às {0}.	Next cleanup at {0}.
+Limpeza automática desativada.	Automatic cleanup turned off.
+Liberar memória residente	Free working-set memory
+Risco moderado · funciona apenas nos processos escolhidos. As páginas são recarregadas quando o programa precisa delas, o que pode deixar a retomada mais lenta.	Moderate risk · applies only to the selected processes. Windows reloads pages when apps need them, which can make resuming an app slower.
+Escaneie 15 perfis conhecidos e configure a preferência de GPU de alto desempenho por aplicativo.	Scan for 15 known apps and set a high-performance GPU preference per app.
+Aplicativos encontrados	Detected apps
+A busca consulta processos, caminhos registrados e diretórios comuns.	The scan checks running processes, registered paths and common installation folders.
+A preferência de alto desempenho pode elevar calor e consumo. Num PC com uma única GPU, o Windows pode manter a mesma GPU. Os ajustes NVIDIA se aplicam apenas a um perfil exclusivo que já exista.	The high-performance preference can increase heat and power use. On a single-GPU PC, Windows may keep using the same GPU. NVIDIA changes require an existing dedicated driver profile.
+Use o botão Reverter no perfil ou abra Histórico e reversão.	Use Restore in the profile or open History & restore.
+Reabra o aplicativo depois da alteração.	Reopen the app after making the change.
+Escanear aplicativos	Scan for apps
+Escolher executável	Choose executable
+Reverter	Restore
+Preferir GPU de alto desempenho	Prefer high-performance GPU
+Preferência restaurada.	Preference restored.
+A preferência já está ativa ou pertence a outra operação.	The preference is already enabled or tracked by another operation.
+Preferência aplicada para a próxima abertura.	Preference set for the next launch.
+Reverter perfil NVIDIA	Restore NVIDIA profile
+NVIDIA · preferir desempenho máximo	NVIDIA · prefer maximum performance
+Perfil NVIDIA restaurado.	NVIDIA profile restored.
+Perfil exclusivo indisponível ou preferência já configurada.	No dedicated profile is available, or the preference is already configured.
+Preferência do driver NVIDIA aplicada.	NVIDIA driver preference applied.
+Painéis de GPU	GPU control panels
+Abra as preferências gráficas do Windows ou ajuste o perfil no Painel NVIDIA.	Open Windows graphics settings or change the profile in NVIDIA Control Panel.
+Gráficos do Windows	Windows graphics settings
+Painel NVIDIA	NVIDIA Control Panel
+Perfis reconhecidos	Recognized profiles
+Consulte o firmware e compare a velocidade configurada da memória com a velocidade declarada pela placa.	Check firmware and compare configured memory speed with the speed reported by the motherboard.
+Inventário de hardware	Hardware inventory
+A consulta usa os dados SMBIOS expostos pelo Windows.	The inventory reads SMBIOS data made available by Windows.
+Consultar hardware	Read hardware details
+Inventário atualizado.	Inventory updated.
+Abrir as opções de firmware	Open firmware options
+Nas opções de recuperação do Windows, escolha Inicialização avançada, Solução de problemas, Opções avançadas e Configurações de Firmware UEFI. Na UEFI, consulte o manual da placa para XMP, EXPO ou DOCP. Compare a configuração e a compatibilidade antes de decidir se deseja alterar.	In Windows Recovery, choose Advanced startup, Troubleshoot, Advanced options, then UEFI Firmware Settings. Check your motherboard manual for XMP, EXPO or DOCP and confirm compatibility before changing anything.
+Abrir recuperação do Windows	Open Windows Recovery
+Alterações em TPM, Secure Boot, ordem de inicialização ou memória podem causar falha de boot ou pedir a chave de recuperação do BitLocker.	Changing TPM, Secure Boot, boot order or memory settings can prevent booting or trigger a BitLocker recovery prompt.
+Consulte o manual da placa e confirme que a chave de recuperação está disponível antes de modificar o firmware. O histórico do Pulso cobre alterações feitas no Windows pelo próprio aplicativo.	Check the motherboard manual and make sure you have the recovery key before changing firmware. Pulse's history covers Windows changes made through Pulse.
+Restaure os valores registrados antes das mudanças feitas pelo Pulso.	Restore the values recorded before Pulse made changes.
+Reverter tudo	Restore all
+{0} operação(ões) no histórico · {1} arquivo(s) na quarentena.	{0} recorded operations · {1} quarantined files.
+Reverter todas as alterações	Restore all changes
+Histórico restaurado.	Recorded settings restored.
+Alguns arquivos ficaram na quarentena porque o destino já está ocupado.	Some files remain in quarantine because files already exist at their original paths.
+Restaurar quarentena	Restore quarantine
+{0} arquivo(s) restaurado(s) · {1} pendente(s).	{0} files restored · {1} pending.
+{0} valor(es) guardado(s)	{0} saved settings
+Operação revertida.	Operation restored.
+Conferir e reaplicar	Check and reapply
+Reaplicar ajuste	Reapply tweak
+Nenhuma alteração disponível para reaplicar.	No changes to reapply.
+{0} alteração(ões) reaplicada(s).	{0} changes reapplied.
+Ajustes do Windows	Windows tweaks
+Escolha uma categoria e leia os efeitos antes de ligar um ajuste. Os interruptores mostram o que foi aplicado pelo Pulso.	Choose a category and review the impact before enabling a tweak. The switches show changes managed by Pulse.
+Encontrar ajustes	Find tweaks
+Sistema	System
+Privacidade	Privacy
+Experiência	Experience
+Energia	Power
+Todas	All categories
+Todos	All
+Ligados	On
+Desligados	Off
+Ligado	On
+Desligado	Off
+Busque por nome, função ou risco.	Search by name, feature or risk.
+Buscar ajustes	Search tweaks
+Ordem · catálogo	Sort · catalog
+Ordem · nome	Sort · name
+Conferir no Windows	Check Windows settings
+Consulta concluída. Os interruptores continuam mostrando as mudanças gerenciadas pelo Pulso.	Check complete. Switches continue to show changes managed by Pulse.
+Lendo as configurações sem alterá-las…	Reading settings…
+Nenhum ajuste corresponde à busca.	No tweaks match your search.
+{0} ajustes · {1} ligados pelo Pulso	{0} tweaks · {1} managed by Pulse
+Selecionado	Selected
+Ver efeitos e reversão	View impact and restore steps
+Ocultar detalhes	Hide details
+O que pode acontecer	What can happen
+Quando faz efeito	When it takes effect
+Como desfazer	How to restore
+Voltar	Go back
+Confirmar alteração	Confirm change
+Aplicar ajuste	Apply tweak
+Requer reinício	Restart required
+Administrador	Administrator
+Ajuste revertido.	Tweak restored.
+Nenhuma mudança registrada. O ajuste já estava configurado, está indisponível nesta máquina ou pertence a outra operação.	No change was recorded. The setting is already configured, unavailable on this PC or tracked by another operation.
+Ajuste registrado. Reinicie o Windows para ativá-lo.	Tweak recorded. Restart Windows to activate it.
+Ajuste registrado. Veja os detalhes para saber quando fará efeito.	Tweak recorded. See the details for when it takes effect.
+Atualizando o ajuste do Windows…	Updating a Windows setting…
+Ponto de restauração	Restore point
+O ponto de restauração pode recuperar arquivos de sistema e o Registro. Para arquivos pessoais, use um backup separado. A Proteção do Sistema precisa estar habilitada.	A restore point can recover system files and the registry. Back up personal files separately. System Protection must be enabled.
+Abrir proteção do sistema	Open System Protection
+Criar ponto de restauração	Create restore point
+Solicitando um ponto de restauração…	Requesting a restore point…
+Ponto de restauração criado.	Restore point created.
+Risco baixo	Low risk
+Risco moderado	Moderate risk
+Risco alto	High risk
+Pode ser permanente	May be permanent
+Entenda o que cada ferramenta altera e escolha por onde começar.	See what each tool changes and choose a starting point.
+Para começar	Getting started
+Veja o painel e rode o diagnóstico do PC Boost. Depois, compare as opções com os recursos que você usa no dia a dia.	Check the dashboard and run the PC Boost scan. Then review the recommendations against the features you use every day.
+Abrir PC Boost	Open PC Boost
+Ver histórico e reversão	Open history and restore
+Mudanças pontuais, como animações e sugestões. Em geral podem ser revertidas pelo histórico.	Small changes such as animations and suggestions, generally reversible from History.
+Pode afetar gravações, rede, bateria ou uma função usada no dia a dia. Leia quando entra em vigor e como restaurar.	May affect capture, networking, battery life or a feature you depend on. Check when the change takes effect and how to restore it.
+Pode afetar atualizações de segurança, hibernação ou componentes do Windows. O Pulso pede uma confirmação separada.	May affect security updates, hibernation or Windows components. Pulse asks for a separate confirmation.
+Pode apagar arquivos, projetos ou configurações locais. Reinstalar um app não recupera dados que só existiam naquela instalação.	May delete files, projects or local settings. Reinstalling an app does not recover data that only existed in that installation.
+Como voltar atrás	How to undo changes
+Desligue o interruptor do ajuste ou abra Histórico e reversão. Para mudanças feitas pelo Windows ou por outros apps, confira a configuração na ferramenta correspondente. O Ponto de Restauração protege configurações do sistema, e um backup protege arquivos pessoais.	Turn off a tweak or open History & restore. For changes made by Windows or other apps, check the corresponding settings. A restore point protects system settings, while a backup protects your personal files.
+Abrir Windows Update	Open Windows Update
+Ajuda oficial do Windows	Official Windows help
+Revise aplicativos opcionais instalados na sua conta e libere espaço removendo só os que você escolher.	Review optional apps installed for your account and remove only those you choose.
+Aplicativos opcionais	Optional apps
+A lista exclui componentes centrais como Microsoft Store e Segurança do Windows. A remoção pode apagar dados locais do app. Faça backup de projetos e confira a sincronização antes de confirmar.	The list excludes core components such as Microsoft Store and Windows Security. Removal may erase local app data. Back up projects and check sync before confirming.
+Ver o que está instalado	Scan installed apps
+{0} aplicativos opcionais reconhecidos nesta conta.	{0} recognized optional apps for this account.
+Consultando os aplicativos da sua conta…	Scanning apps for your account…
+Abrir configurações de aplicativos	Open app settings
+Aguardando verificação	Scan pending
+Instalado nesta conta	Installed for this account
+Protegido nesta instalação	Protected on this installation
+Ausente nesta conta	Absent from this account
+Remover	Remove
+Remover {0}?	Remove {0}?
+Remover da minha conta	Remove from my account
+Remoção cancelada.	Removal canceled.
+O Windows ainda mostra o aplicativo nesta conta.	Windows still lists the app for this account.
+Aplicativo removido da conta atual.	App removed from the current account.
+Buscar na Store	Find in Store
+Timer do Windows	Windows timer
+Teste a precisão de esperas curtas. É um diagnóstico do Pulso, separado da latência de entrada e dos FPS de um jogo.	Test short wait intervals in Pulse. Input latency and a game’s FPS are separate measurements.
+Teste de temporização	Timer benchmark
+O teste mede quanto tempo o próprio Pulso espera quando pede uma pausa de 1 ms.	Measures how long Pulse waits when it asks for a one-millisecond delay.
+Medir esperas de 1 ms	Measure 1 ms waits
+Intervalo aceito pela API: {0} a {1} ms. Em 32 esperas, a mediana foi {2} ms e o percentil 95 foi {3} ms.	API range: {0} to {1} ms. Across 32 waits, the median was {2} ms and the 95th percentile was {3} ms.
+Medição concluída.	Measurement complete.
+Solicitar maior resolução de timer	Request higher timer resolution
+Solicitar maior resolução	Request higher resolution
+A solicitação fica ativa enquanto o Pulso estiver aberto.	The request remains active while Pulse is open.
+O Pulso está solicitando {0} ms.	Pulse is requesting {0} ms.
+Nesta versão antiga do Windows, a solicitação pode afetar o timer de outros processos e aumentar o consumo de energia.	On this older version of Windows, the request may affect timers in other processes and increase power use.
+Mudar a resolução do timer?	Change timer resolution?
+Solicitação de resolução encerrada.	Timer request ended.
+Resolução de {0} ms solicitada.	Requested {0} ms resolution.
+Compatibilidade com Windows 11	Windows 11 compatibility
+Verifica a geração do TPM e o estado do Secure Boot informados pelo Windows. Processador, armazenamento e outros requisitos precisam de verificação própria.	Checks the TPM version and Secure Boot status reported by Windows. Check processor, storage and other requirements separately.
+Verificar TPM e Secure Boot	Check TPM and Secure Boot
+Verificação de compatibilidade concluída.	Compatibility check complete.
+Requisitos oficiais do Windows 11	Official Windows 11 requirements
+Desligue o ajuste aqui ou use Histórico e reversão. O Pulso repõe os valores que registrou antes de aplicar.	Turn off the tweak here or use History & restore. Pulse restores the settings it recorded before applying the change.
+Pode pedir um novo login ou a reabertura do aplicativo.	May require signing in again or reopening the app.
+Reversão pendente.	Restore pending.
+Selecione o provedor DNS.	Select the DNS provider.
+{0} arquivo(s) elegível(is) · {1} MiB.	{0} eligible files · {1} MiB.
+{0} arquivo(s) na quarentena · {1} MiB movidos.	{0} quarantined files · {1} MiB moved.
+{0} arquivo(s) removido(s) da quarentena.	{0} files removed from quarantine.
+Limpeza automática · {0} arquivo(s) movido(s) para a quarentena.	Automatic cleanup · {0} files moved to quarantine.
+{0} executável(is) localizado(s) em 15 perfis conhecidos.	{0} executables located among 15 known profiles.
+sem resposta válida	no valid reply
+Janela indisponível	Window unavailable
+O Pulso já está aberto para este usuário.	Pulse is already running for this user.
+Use o botão Administrador no topo e autorize a elevação do Windows.	Use Run as administrator in the top bar and approve the Windows prompt.
+O Windows não informou as resoluções disponíveis.	Windows did not report the supported resolutions.
+O Windows recusou o pedido de resolução.	Windows rejected the timer resolution request.
+O Windows recusou o encerramento da solicitação.	Windows could not end the timer resolution request.
+O Windows não informou o modo de último acesso NTFS.	Windows did not report the NTFS last-access mode.
+O Windows ainda está processando a Projeção sem Fio. Consulte Recursos Opcionais.	Windows is still processing Wireless Display. Check Optional Features.
+O Windows não informou o tipo ou a configuração da hibernação em formato reconhecido.	Windows did not expose a recognizable hibernation type or configuration.
+Escolha um jogo reconhecido da sessão atual do Windows.	Choose a recognized game from the current Windows session.
+Esse executável pertence à lista protegida.	This executable is on the protected list.
+O aplicativo não pertence ao catálogo do Pulso.	The app is outside the Pulse catalog.
+Ajuste avançado desconhecido.	Unknown advanced tweak.
+Captura de quadros solicitada.	Frame capture requested.
+Captura de quadros desativada.	Frame capture turned off.
+PresentMon indisponível.	PresentMon unavailable.
+Captura bloqueada. Abra o Pulso em Modo administrador ou use uma conta do grupo Performance Log Users.	Capture blocked. Run Pulse as administrator or use an account in the Performance Log Users group.
+Captura de quadros encerrada com código {0}.	Frame capture ended with code {0}.
+Saturação provável da GPU 3D	Likely 3D GPU bottleneck
+Pressão provável de memória	Likely memory pressure
+Saturação provável da CPU	Likely CPU bottleneck
+Amostras do sistema sem saturação média evidente	No clear sustained bottleneck in the system samples
+Compatibilidade de atualização do Windows 11	Windows 11 upgrade compatibility
+Registra a opção legada de atualização para instaladores que a reconhecem.	Sets the legacy upgrade option for installers that recognize it.
+Desativar atualizações automáticas do Windows	Turn off automatic Windows updates
+Aplica a política que desativa a atualização automática, inclusive de segurança.	Applies the policy to disable automatic updates, including security updates.
+Desativar relatórios de erros	Turn off error reporting
+Desativa a política de relatórios de falhas e a próxima inicialização do serviço Windows Error Reporting.	Disables crash reporting through policy and prevents the next start of the Windows Error Reporting service.
+Desativar serviço de Fax	Disable the Fax service
+Impede a próxima inicialização do serviço de fax legado, quando instalado.	Prevents the legacy Fax service from starting again if installed.
+Desativar hibernação	Disable hibernation
+Libera o arquivo de hibernação no disco e desativa as funções que dependem dele.	Removes the hibernation file and turns off features that rely on it.
+Desativar atualizações automáticas da Store	Turn off automatic Store updates
+Aplica a política de atualização automática dos aplicativos da Microsoft Store.	Applies the automatic-update policy for Microsoft Store apps.
+Remover recepção de projeção Miracast	Remove Miracast receiving
+Remove o recurso opcional Projeção sem Fio usado para receber a imagem de outro dispositivo.	Removes the optional Wireless Display feature used to receive projection from another device.
+Desativar registro de último acesso no NTFS	Disable NTFS last-access timestamps
+Impede que o NTFS atualize o horário de último acesso a arquivos e pastas.	Stops NTFS from updating last-access timestamps on files and folders.
+Modo de Jogo do Windows	Windows Game Mode
+Ativa a preferência de otimização de jogos do Windows.	Enables the Windows preference for optimizing games.
+Captura de jogos em segundo plano	Background game recording
+Desliga a captura em segundo plano da Game Bar.	Turns off background recording in Game Bar.
+Captura pela Xbox Game Bar	Xbox Game Bar recording
+Desativa a captura de aplicativos pela Game Bar.	Turns off capture by Game Bar.
+Gravação do Game DVR	Game DVR recording
+Desabilita a configuração de gravação do usuário.	Turns off the recording preference for this user.
+Silenciar notificações	Mute notifications
+Desativa os avisos em forma de toast para este usuário.	Turns off toast notifications for this user.
+Repetição do teclado · início	Keyboard repeat delay
+Reduz o tempo até começar a repetir uma tecla mantida pressionada.	Reduces the time before a held key starts repeating.
+Repetição do teclado · velocidade	Keyboard repeat rate
+Ajusta a taxa de repetição do teclado para o valor máximo.	Sets keyboard repeat to the fastest rate.
+Aceleração do mouse	Mouse acceleration
+Desativa a aceleração do ponteiro no Windows.	Turns off pointer acceleration in Windows.
+Tempo dos menus	Menu delay
+Abre submenus do Windows depois de 150 ms.	Opens Windows submenus after 150 ms.
+Animação ao minimizar	Minimize animation
+Desativa animações de minimizar e restaurar janelas.	Turns off minimize and restore animations.
+Animações da barra de tarefas	Taskbar animations
+Desliga animações da barra de tarefas.	Turns off taskbar animations.
+Transparência	Transparency
+Desativa os efeitos de transparência da interface.	Turns off transparency effects in the Windows interface.
+Miniaturas no Explorador	File Explorer thumbnails
+Mostra ícones no lugar de miniaturas para evitar sua geração.	Shows icons in place of generated thumbnails.
+Arquivos recentes	Recent files
+Desativa o histórico de documentos recentes nas listas do Windows.	Turns off recent document history in Windows lists.
+Histórico de abertura de apps	App launch history
+Desativa o rastreamento de abertura de aplicativos pelo Explorador.	Turns off app launch tracking in File Explorer.
+Promoções no Explorador	File Explorer promotions
+Oculta avisos de sincronização, incluindo algumas ofertas da Microsoft.	Hides sync notifications, including some Microsoft offers.
+Dicas do Windows	Windows tips
+Desativa sugestões e dicas do sistema.	Turns off Windows tips and suggestions.
+Sugestões no menu Iniciar	Start menu suggestions
+Desativa sugestões de aplicativos do provedor de conteúdo.	Turns off content provider app suggestions.
+Boas-vindas após atualizações	Post-update welcome screen
+Desativa a experiência de boas-vindas após atualizações.	Turns off the welcome screen after updates.
+Sugestões personalizadas	Personalized suggestions
+Desativa uma categoria de sugestões promocionais do Windows.	Turns off one category of promotional suggestions in Windows.
+Conteúdo sugerido nas Configurações	Suggested content in Settings
+Desativa recomendações comerciais nas Configurações.	Turns off promotional recommendations in Settings.
+Identificador de publicidade	Advertising ID
+Desliga o identificador de publicidade para o usuário.	Turns off the advertising ID for this user.
+Experiências personalizadas	Tailored experiences
+Desativa experiências personalizadas baseadas em dados de diagnóstico.	Turns off experiences personalized with diagnostic data.
+Otimizações de tela cheia	Fullscreen optimizations
+Altera a preferência FSE do usuário. Compare por jogo antes de manter.	Changes your fullscreen optimization preference. Compare results per game before keeping it.
+Política de gravação	Recording policy
+Aplica a política de gravação no computador inteiro.	Applies a recording policy across the PC.
+Serviço de demonstração	Retail demo service
+Desabilita a inicialização futura do modo de demonstração de loja.	Prevents the retail demo service from starting again.
+Serviço Windows Insider	Windows Insider service
+Desabilita a inicialização futura do serviço Insider. Use somente se não participar do programa.	Prevents the Insider service from starting again. Use only if you do not participate in the program.
+Instalação remota da Store	Remote Store installation
+Desabilita a inicialização futura do serviço PushToInstall.	Prevents the PushToInstall service from starting again.
+Telemetria · CEIP	CEIP telemetry
+Desabilita o agendamento Consolidator quando a tarefa existe.	Disables the Consolidator task when present.
+Telemetria · Appraiser	Appraiser telemetry
+Pausa a tarefa de compatibilidade. Reative antes de avaliar uma atualização de versão.	Turns off the compatibility task. Restore it before checking a Windows version upgrade.
+Telemetria · Office	Office telemetry
+Desabilita a tarefa de telemetria do Office 2016 quando instalada.	Disables the Office 2016 telemetry task when installed.
+Telemetria · Firefox	Firefox telemetry
+Aplica a política DisableTelemetry do Firefox.	Applies Firefox’s DisableTelemetry policy.
+Plano de alto desempenho	High-performance power plan
+Ativa uma cópia do plano do Windows. Pode aumentar o consumo de energia.	Activates a copy of the Windows power plan. It may increase power use.
+Remove o aplicativo da sua conta do Windows. Configurações, downloads e dados que existam só no aplicativo podem se perder. A remoção não se estende às outras contas.	Removes the app for your Windows account. Settings, downloads and data stored only in the app may be lost. Other accounts keep their installations.
+A Microsoft Store pode disponibilizar o aplicativo para reinstalação. Reinstalar não restaura dados apagados ou conteúdo que não foi sincronizado.	The Microsoft Store may offer the app for reinstallation. Reinstalling cannot restore deleted data or content that was never synced.
+Exclui de vez os arquivos já movidos para a quarentena. O espaço em disco é liberado.	Permanently deletes files already moved to quarantine and frees their disk space.
+O Pulso consegue restaurar arquivos enquanto eles estão na quarentena. Depois de esvaziá-la, a recuperação depende de backup.	Pulse can restore files while they are quarantined. After the quarantine is emptied, recovery depends on a backup.
+A mudança afeta a resolução de nomes no adaptador selecionado. VPNs, redes corporativas, filtros familiares e serviços locais podem depender do DNS atual.	This changes name resolution on the selected adapter. VPNs, company networks, family filters and local services may depend on the current DNS.
+A mudança normalmente é imediata. O teste mede DNS IPv4 em milissegundos, uma métrica diferente do ping do jogo.	The change usually takes effect immediately. The test measures IPv4 DNS response time, which is different from a game's network ping.
+Uma resolução menor pode mudar a precisão de esperas curtas. Pode elevar o consumo e a frequência de atividade do processador.	A shorter resolution may change the accuracy of short waits. It can increase power consumption and processor wake-ups.
+Use o interruptor para encerrar a solicitação ou feche o Pulso. O controle é temporário e, nas versões modernas do Windows, vale para o processo que fez o pedido.	Turn the switch off or close Pulse. The request is temporary and applies to the requesting process on modern Windows versions.
+O Windows 11 pode ignorar a solicitação quando o Pulso está minimizado ou encoberto.	Windows 11 may ignore the request when Pulse is minimized or fully obscured.
+O Windows passa a usar a preferência de Modo de Jogo. Os efeitos variam por jogo e computador.	Windows uses the Game Mode preference. Effects vary by game and PC.
+A Game Bar pode deixar de manter os últimos segundos gravados. Quem usa o atalho de captura retroativa perde essa função enquanto o ajuste estiver ligado.	Game Bar may stop retaining the previous few seconds. The shortcut to record what just happened may stop working while this tweak is on.
+Desativa a preferência de captura de apps. Gravação manual e atalhos da Game Bar podem deixar de funcionar para esta conta.	Turns off the app capture preference. Manual recording and Game Bar shortcuts may stop working for this account.
+Desativa a gravação de jogos desta conta. Os vídeos que já foram salvos ficam na pasta de capturas.	Turns off game recording for this account. Previously saved videos remain in the capture folder.
+Avisos em faixa podem sumir, inclusive notificações de calendário, download e mensagens. Reative se depender de lembretes visuais.	Notification banners may disappear, including calendar, download and message alerts. Restore the setting if you rely on visual reminders.
+Uma tecla segurada começa a repetir mais cedo. Pode gerar caracteres duplicados se você costuma manter teclas pressionadas. A latência do primeiro toque é uma métrica separada.	Held keys start repeating earlier, which may create duplicate characters. Initial key press latency is a separate measurement.
+Aumenta a quantidade de caracteres repetidos por segundo quando a tecla fica pressionada.	Increases the number of repeated characters per second while a key is held.
+Deixa a relação entre o movimento do mouse e o ponteiro mais uniforme. O cursor pode parecer mais lento em movimentos rápidos; jogos com entrada bruta podem usar outra configuração.	Makes the relationship between mouse and pointer movement more consistent. The pointer may feel slower during fast movements. Games using raw input may have separate settings.
+Submenus para os quais o Windows lê essa preferência abrem mais cedo quando você passa o cursor. O efeito é visual.	Windows submenus that use this preference appear sooner on hover. The effect is visual.
+A aparência de minimizar e restaurar janelas muda. O conteúdo das janelas é preservado.	Changes the visual effect used to minimize and restore windows. Window contents are preserved.
+Reduz algumas animações visuais da barra de tarefas. O resultado depende da versão do Explorador.	Reduces some taskbar animations. The effect depends on the version of File Explorer.
+Elementos translúcidos passam a ter fundo opaco nos componentes do Windows que respeitam a preferência.	Translucent elements become opaque in Windows components that honor this preference.
+Pastas de fotos e vídeos exibem ícones genéricos em vez de prévias. Os arquivos continuam disponíveis.	Photo and video folders show generic icons in place of previews. The files remain available.
+Atalhos para documentos recentes podem desaparecer de listas do Windows. Reverter a preferência pode não recriar entradas antigas.	Recent document shortcuts may disappear from Windows lists. Restoring the setting may not recreate old entries.
+Listas de aplicativos mais usados podem perder personalização porque o Explorador reduz o histórico de abertura.	Frequently used app lists may become less personalized because File Explorer tracks fewer launches.
+Alguns avisos do provedor de sincronização somem do Explorador, entre eles ofertas e avisos informativos.	Some sync provider notices disappear from File Explorer, including offers and informational prompts.
+O Windows exibe menos dicas quando essa preferência é respeitada. Útil se os avisos distraem durante o uso.	Windows shows fewer tips where this preference is supported. This can reduce interruptions.
+Reduz uma fonte de sugestões de aplicativos no menu Iniciar. O efeito varia conforme a edição e a versão.	Reduces one source of app suggestions in Start. Effects vary by Windows edition and version.
+Pode ocultar a tela que apresenta recursos novos após uma atualização. A instalação da atualização segue o fluxo normal.	May hide the screen that introduces new features after an update. Updates still install normally.
+Reduz uma categoria de sugestões do Windows. Alguns anúncios e sugestões usam configurações separadas.	Reduces one category of Windows suggestions. Other ads and suggestions may use separate settings.
+Reduz recomendações promocionais numa seção das Configurações. As opções do sistema continuam acessíveis.	Reduces promotional recommendations in part of Settings. System settings remain accessible.
+Apps que respeitam essa preferência deixam de usar o identificador de publicidade da conta. Anúncios contextuais podem continuar.	Apps that honor this setting stop using the account's advertising ID. Contextual ads may remain.
+Reduz a personalização com dados de diagnóstico. O Windows pode continuar coletando os dados exigidos pela configuração e pela edição.	Reduces personalization based on diagnostic data. Windows may still collect data required by your settings and edition.
+O modo de tela cheia, as sobreposições e a troca de janela podem se comportar de forma diferente. Compare os resultados no mesmo jogo antes de manter.	Fullscreen behavior, overlays and window switching may change. Compare results in the same game before keeping the tweak.
+Reabra o jogo para testar.	Reopen the game to test it.
+Afeta contas de todo o computador. Gravação ou transmissão pela Game Bar pode ficar indisponível até reverter a política.	Affects all accounts on the PC. Game Bar recording or broadcasting may stay unavailable until the policy is restored.
+Interrompe a próxima inicialização do serviço de demonstração de loja. Em unidades que usam o modo de demonstração, conserve o serviço.	Prevents the retail demo service from starting again. Keep the service enabled on devices used for demonstrations.
+Pode interromper funções do Programa Windows Insider. Deixe desligado no Pulso se você recebe compilações de prévia.	May interrupt Windows Insider features. Keep this tweak off if you receive preview builds.
+Pode impedir que outro dispositivo acione pela Store uma instalação remota neste PC.	May stop another device from triggering a Store installation remotely on this PC.
+Desativa apenas a tarefa Consolidator, quando presente. Outras tarefas e canais de diagnóstico continuam sujeitos às suas configurações.	Disables only the Consolidator task, when present. Other tasks and diagnostic channels follow their own settings.
+Interrompe uma tarefa que avalia compatibilidade de aplicativos. Reative antes de investigar uma atualização de versão.	Turns off a task that checks app compatibility. Restore it before investigating a Windows version upgrade.
+Afeta uma tarefa do Office 2016 quando ela existe. Versões diferentes podem usar mecanismos próprios.	Affects an Office 2016 task when present. Other versions may use separate mechanisms.
+O Firefox pode desativar a telemetria se respeitar a política instalada. O ajuste vale para todos os perfis do navegador no PC.	Firefox may stop sending telemetry if it honors the policy. The tweak applies to all browser profiles on the PC.
+Reabra o Firefox.	Reopen Firefox.
+Um plano mais agressivo pode elevar consumo, temperatura e ruído. Em notebook, a bateria pode acabar mais rápido.	A more aggressive power plan can increase power use, heat and noise. Laptops may drain their battery faster.
+O plano é trocado ao aplicar.	The power plan changes when you apply the tweak.
+A opção legada destinava-se à atualização no próprio Windows com processador incompatível ou TPM 1.2. Instaladores recentes podem ignorá-la. TPM físico, Secure Boot e os demais controles do firmware continuam com o estado atual. Uma instalação em máquina incompatível pode ficar sem suporte e sem garantia de atualizações.	The legacy option targeted in-place upgrades on unsupported processors or systems with TPM 1.2. Recent installers may ignore it. Physical TPM, Secure Boot and firmware controls keep their existing state. Unsupported installations may lose support and may not receive updates.
+A opção, quando reconhecida, só é consultada pelo instalador. Aplicar no Pulso não instala o Windows.	Only a compatible Windows installer reads this option. Applying it in Pulse changes a setting only.
+O Pulso reverte o valor do Registro. Depois de instalar o Windows, o retorno à versão anterior depende da recuperação do Windows ou de um backup.	Pulse restores the registry value. After installing Windows, reverting the Windows version depends on Windows Recovery or a backup.
+Pode impedir que correções de segurança, estabilidade e drivers cheguem automaticamente. As atualizações já instaladas permanecem. Políticas da empresa e a edição do Windows podem prevalecer.	May stop automatic security, stability and driver updates. Installed updates remain. Your Windows edition and organizational policies can override this setting.
+O efeito depende da próxima leitura da política pelo Windows Update. A tela do Windows Update permite conferir a situação.	Takes effect when Windows Update next reads the policy. Check its status in Windows Update.
+O Windows pode enviar menos relatórios de falhas. Isso pode deixar menos material para suporte técnico identificar por que um aplicativo travou. O serviço pode continuar ativo até terminar a sessão atual.	Windows may send fewer crash reports, leaving technical support with less information. The service may stay active until the current session ends.
+Envio ou recebimento de fax pelo componente legado deixa de funcionar quando o serviço parar. Computadores sem esse serviço ignoram o ajuste.	Legacy fax sending or receiving stops once the service stops. PCs without the service skip the tweak.
+Remove o arquivo de hibernação e pode desativar a Inicialização Rápida e a suspensão híbrida. Em notebook, a suspensão comum pode gastar bateria durante períodos longos.	Removes the hibernation file and may turn off Fast Startup and hybrid sleep. On a laptop, regular sleep may consume battery during long idle periods.
+A liberação do arquivo é imediata quando o Windows aceita o comando.	The file is freed as soon as Windows accepts the command.
+O Pulso tenta restaurar o tipo e o tamanho registrados. É preciso ter espaço em disco. Uma sessão que estava salva não pode ser recuperada pelo Pulso.	Pulse attempts to restore the recorded hibernation type and size. Sufficient disk space is required. A previously saved session is not recovered.
+Aplicativos da Store podem ficar sem correções automáticas. Atualize pela Biblioteca da Store enquanto a política estiver ativa. Algumas edições podem ignorá-la.	Store apps may stop receiving automatic fixes. Use the Store Library to update manually while the policy is active. Some editions may ignore it.
+Impede a recepção por Projeção sem Fio neste PC quando o componente é removido. O envio para uma TV pela tecla Windows + K é uma função distinta e pode continuar disponível.	The removal blocks incoming projection through Wireless Display on this PC. Casting to a TV with Windows + K uses a separate feature and may still work.
+O Windows pode pedir reinício. A reinstalação pode baixar arquivos do Windows Update.	Windows may require a restart. Reinstallation may download files from Windows Update.
+Use Histórico e reversão ou reinstale Projeção sem Fio em Recursos opcionais. Uma rede corporativa pode exigir que o administrador forneça os arquivos.	Use History & restore or reinstall Wireless Display from Optional Features. On a managed network, an administrator may need to supply the files.
+Ferramentas que decidem o que mover, compactar ou arquivar pela data do último acesso podem passar a tomar decisões diferentes. O horário da última modificação é independente.	Tools that move, compress or archive files based on last-access time may behave differently. The last-modified timestamp is separate.
+Reinicie o Windows para a mudança ter efeito. A reversão também pode exigir reinício, e os acessos que deixaram de ser registrados não são reconstruídos.	Restart Windows for the change to take effect. Restoring the setting may also require a restart, and missing access timestamps cannot be reconstructed.
+Editor de vídeo. Exporte projetos ou confira a sincronização antes de remover.	Video editor. Export projects or check sync before removing.
+Assistente legado. Pode aparecer em instalações antigas do Windows.	Legacy assistant that may be present on older Windows installations.
+Agregador de notícias. A lista do navegador e os widgets têm configurações separadas.	News app. Browser news and widgets have separate settings.
+Aplicativo de previsão do tempo. O widget pode ter comportamento independente.	Weather forecast app. The widget may work separately.
+Loja e biblioteca Xbox no PC. Conserve se usa o Game Pass ou gerencia jogos pelo aplicativo.	Xbox store and library for PC. Keep it if you use Game Pass or manage games through Xbox.
+Atalho de suporte e solução de problemas da Microsoft. Alguns caminhos de diagnóstico abrem esse aplicativo.	Microsoft support and troubleshooting app. Some troubleshooting links open it.
+Tutoriais de introdução e dicas da Microsoft.	Microsoft introductions and tips.
+Coleção de jogos. Verifique se o progresso da conta está sincronizado.	Game collection. Check that account progress is synced.
+Aplicativo legado de contatos. Confira onde a lista está sincronizada.	Legacy contacts app. Check where your contacts are synced.
+Envia comentários e relatórios à Microsoft.	Sends feedback and reports to Microsoft.
+Mapas e rotas. Mapas armazenados offline podem precisar ser baixados novamente.	Maps and directions. Offline maps may need to be downloaded again.
+Integra chamadas, mensagens e notificações do telefone. Um novo vínculo pode ser necessário depois de reinstalar.	Integrates phone calls, messages and notifications. You may have to link your phone again after reinstalling.
+Reprodutor e acesso ao catálogo de compras da Microsoft. Consulte a conta antes de remover.	Media player and access to Microsoft purchases. Check your account before removing.
+Microsoft Notícias	Microsoft News
+Clima	Weather
+Obter Ajuda	Get Help
+Pessoas	People
+Hub de Comentários	Feedback Hub
+Mapas do Windows	Windows Maps
+Vincular ao Celular	Phone Link
+Filmes e TV	Movies & TV
+Windows · {0}	Windows · {0}
+consulte o plano de energia ativo nas Configurações	check the active power plan in Settings
+recurso indisponível	feature unavailable
+preferência configurada	setting configured
+preferência não configurada	setting not configured
+configuração parcial	partially configured
+a consulta pode exigir administrador	this check may require administrator rights
+consulta indisponível	check unavailable
+Já configurado · {0}	Already configured · {0}
+Disponível · {0}	Available · {0}
+TPM: não detectado.	TPM: not detected.
+TPM: especificação {0} · habilitado {1}	TPM: specification {0} · enabled {1}
+TPM: o Windows não disponibilizou a consulta nesta conta.	TPM: Windows did not expose this information to the current account.
+Secure Boot: ativo.	Secure Boot: active.
+Secure Boot: inativo.	Secure Boot: inactive.
+Secure Boot: estado não confirmado. A consulta pode exigir administrador e firmware UEFI.	Secure Boot: status unconfirmed. The check may require administrator rights and UEFI firmware.
+Vídeo · {0}	Graphics · {0}
+Firmware · {0}	Firmware · {0}
+Placa-mãe · {0}	Motherboard · {0}
+Memória {0} · configurada {1} / declarada {2} (valores SMBIOS){3}	Memory {0} · configured {1} / rated {2} (SMBIOS values){3}
+ · abaixo da velocidade declarada	 · below rated speed
+{0} processo(s) atendido(s) · {1} MiB liberados naquele instante.	{0} processes trimmed · {1} MiB released at that moment.
+Abrir o Pulse	Open Pulse
+Abrir perfis	Open profiles
+Sair do Pulse	Exit Pulse
+O Pulse continua ativo na bandeja. Use Sair do Pulse para encerrar.	Pulse is still running in the notification area. Choose Exit Pulse to close it.
+Perfis	Profiles
+Estudo	Study
+Trabalho	Work
+Economia de energia	Battery Saver
+Renderização	Rendering
+Aplique configurações temporárias para estudar, trabalhar ou renderizar. Os perfis continuam ativos na bandeja.	Apply temporary settings for studying, working or rendering. Profiles stay active in the tray.
+Perfil ativo	Active profile
+Nenhum perfil de rotina ativo.	No routine profile is active.
+{0} · até {1}	{0} · until {1}
+Encerrar perfil e reverter	End profile and restore
+Escolher perfil	Choose a profile
+Os ajustes de energia exigem administrador. O Pulse mantém o estado anterior para reverter ao encerrar, atingir o prazo ou sair.	Power changes require administrator rights. Pulse records the previous settings and restores them when the profile ends or Pulse exits.
+Duração do perfil	Profile duration
+Até eu encerrar	Until I end it
+Silencia avisos na tela para reduzir distrações. Lembretes visuais podem passar despercebidos.	Mutes on-screen notifications to reduce distractions. You may miss visual reminders.
+Ativa o plano equilibrado e reduz capturas de jogos em segundo plano. A Game Bar pode deixar de gravar os últimos segundos.	Switches to Balanced and reduces background game recording. Game Bar may stop keeping the previous few seconds.
+Solicita o plano econômico e desativa a transparência. O computador pode responder mais devagar.	Requests the Power Saver plan and turns off transparency. The computer may respond more slowly.
+Usa alto desempenho e reduz capturas em segundo plano. Pode aumentar calor, ruído e consumo.	Uses high performance and reduces background recording. This may increase heat, noise and power use.
+Encerrar o perfil restaura os valores registrados. Um ajuste já usado por outro perfil fica com o primeiro perfil que o aplicou.	Ending the profile restores the recorded values. If another profile already controls a setting, it stays in control.
+Algumas interfaces do Windows podem ler a configuração na próxima abertura.	Some Windows interfaces may pick up the setting the next time they open.
+Ativar perfil	Activate profile
+Nenhuma mudança nova foi necessária para esse perfil.	This profile required no new changes.
+{0} ajustes temporários de rotina aplicados.	{0} temporary routine settings applied.
+Perfil de rotina encerrado.	Routine profile ended.
+Medir sem perfil	Measure without a profile
+Para estimar FPS, jogue por pelo menos um minuto sem perfil e outra vez com perfil. Use a mesma cena, resolução e qualidade gráfica.	To estimate FPS, play for at least one minute without a profile and then with one. Use the same scene, resolution and graphics quality.
+Inicia o perfil do jogo reconhecido, inclusive com o Pulse na bandeja.	Starts the recognized game’s profile, including while Pulse is in the tray.
+Detecção de jogos ativada.	Game detection enabled.
+Detecção de jogos desativada.	Game detection disabled.
+Configurações gerais de jogo	General game settings
+Essas opções são usadas quando o jogo não tem um perfil próprio. Salve o perfil para as próximas partidas.	Used when the game has no custom profile. Save these settings for future sessions.
+Perfis por jogo	Per-game profiles
+Escolha um jogo para revisar a recomendação automática ou salvar um perfil próprio.	Choose a game to review its automatic recommendation or save a custom profile.
+Jogo do perfil	Game for this profile
+Competitivo	Competitive
+Gráfico	Graphics
+Leve	Lightweight
+Equilibrado	Balanced
+Perfil recomendado · {0}	Recommended profile · {0}
+Competitivo e gráfico elevam a prioridade quando permitido. Leve mantém a prioridade normal. Captura, energia e notificações podem ser ajustadas por jogo.	Competitive and graphics profiles raise priority when allowed. Lightweight keeps normal priority. Capture, power and notifications can be set per game.
+Priorizar o processo do jogo	Prioritize the game process
+Usa prioridade Acima do normal. Aplicativos de fundo podem receber menos CPU.	Uses Above normal priority. Background apps may receive less CPU time.
+Requer administrador e alimentação externa. O plano anterior é restaurado.	Requires administrator rights and external power. Pulse restores the previous power plan.
+Alguns lembretes podem ficar menos visíveis enquanto o perfil estiver ativo.	You may miss some visual reminders while the profile is active.
+Liberar RAM dos apps escolhidos	Free RAM for selected apps
+Esses aplicativos podem demorar mais para voltar a responder.	These apps may take longer to respond when you return to them.
+A captura exige permissões do Windows e alimenta a comparação de FPS.	Capture requires Windows permissions and supplies measurements for the FPS comparison.
+Apps para reduzir prioridade · nomes separados por vírgula	Apps to deprioritize · comma-separated names
+Apps para pedir fechamento · nomes separados por vírgula	Apps to ask to close · comma-separated names
+Serviço opcional · pausa temporária com administrador	Optional service · temporary pause with administrator rights
+Salvar perfil do jogo	Save game profile
+Salvar ações automáticas em segundo plano?	Save automatic background actions?
+Pode solicitar o fechamento dos apps indicados quando o jogo iniciar. Alguns apps pedem para salvar o trabalho. O Pulse não força o fechamento. Serviços opcionais podem ficar indisponíveis durante a partida.	Pulse can ask the listed apps to close when the game starts. Some apps prompt you to save work. Pulse does not force them to close. Optional services may be unavailable during the session.
+Ao fim da sessão, o Pulse tenta reiniciar os serviços que estavam ativos. Para voltar aos aplicativos fechados, abra-os novamente.	When the session ends, Pulse attempts to restart services that were running. Reopen any apps that closed.
+Perfil do jogo salvo para a próxima sessão.	Game profile saved for the next session.
+Restaurar recomendação	Restore recommendation
+Configurar GPU do jogo	Configure game GPU
+Preferência de GPU do jogo restaurada.	Game GPU preference restored.
+Executável do jogo (*.exe)|*.exe	Game executable (*.exe)|*.exe
+Escolha o executável correspondente ao jogo selecionado.	Choose the executable for the selected game.
+Preferência de GPU disponível na próxima abertura. Use este botão novamente para reverter.	The GPU preference applies the next time the game starts. Use this button again to restore it.
+Encerre o perfil de rotina antes de medir a referência.	End the routine profile before measuring the baseline.
+Medição de referência ativa.	Baseline measurement active.
+Referência	Baseline
+Com perfil	With profile
+Sessão sem comparação	Unpaired session
+prioridade do jogo	game priority
+plano de energia	power plan
+{0} solicitações de fechamento enviadas.	{0} requests to close apps sent.
+{0} · {1} ajuste(s) temporário(s).	{0} · {1} temporary tweaks.
+Recursos indisponíveis: {0}.	Unavailable features: {0}.
+Estimativa de FPS do último jogo	FPS estimate for the last game
+Nenhum jogo registrado ainda. Abra o Modo de jogo para iniciar uma sessão.	No game recorded yet. Open Game Mode to start a session.
+{0} · cerca de {1} FPS com perfil. Referência: {2} FPS. Diferença observada: {3}%.	{0} · about {1} FPS with the profile. Baseline: {2} FPS. Observed difference: {3}%.
+{0} · última medição: {1} FPS. Falta uma medição comparável com ou sem perfil.	{0} · latest measurement: {1} FPS. A comparable measurement with or without the profile is still needed.
+{0} · sem FPS medido. Registre uma referência e uma sessão com perfil no Modo de jogo.	{0} · no FPS data yet. Record a baseline and a profiled session in Game Mode.
+Serviço fora da lista de sessões do Pulse.	This service is outside Pulse's session list.
+Estado do serviço inválido.	Invalid service state.

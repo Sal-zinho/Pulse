@@ -1,0 +1,61 @@
+<Window x:Class="Pulso.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:Pulso"
+ Icon="Assets/Pulse.ico"
+ Title="Pulse" Width="1170" Height="800" MinWidth="885" MinHeight="600"
+ FontFamily="Segoe UI" FontSize="14" WindowStartupLocation="CenterScreen" Background="{DynamicResource Paper}">
+ <Grid>
+  <Grid.ColumnDefinitions><ColumnDefinition Width="218"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+  <Border Background="{DynamicResource Sidebar}" Padding="16,18">
+   <DockPanel LastChildFill="True">
+    <StackPanel DockPanel.Dock="Top" Margin="2,8,0,22">
+     <StackPanel Orientation="Horizontal">
+      <Border Background="{DynamicResource LogoFrame}" CornerRadius="10" Width="46" Height="46" VerticalAlignment="Center">
+       <Image Source="Assets/Pulse-logo.png" Width="39" Height="39" RenderOptions.BitmapScalingMode="HighQuality"/>
+      </Border>
+      <TextBlock Text="Pulse" FontSize="29" FontWeight="Bold" Margin="8,0,0,0" VerticalAlignment="Center"/>
+     </StackPanel>
+     <TextBlock x:Name="ProductLine" Foreground="{DynamicResource Muted}" FontSize="12" Margin="0,10,0,0"/>
+    </StackPanel>
+    <StackPanel DockPanel.Dock="Bottom" Margin="2,10,0,0">
+     <Separator Background="{DynamicResource Border}"/>
+     <TextBlock Text="Pulse 1.2.1" FontSize="12" Margin="0,8,0,1"/>
+     <TextBlock x:Name="ProductPolicy" Foreground="{DynamicResource Muted}" FontSize="12"/>
+     <StackPanel x:Name="ExitActions" Margin="0,7,0,0"/>
+    </StackPanel>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+     <StackPanel x:Name="Navigation"/>
+    </ScrollViewer>
+   </DockPanel>
+  </Border>
+  <Grid Grid.Column="1">
+   <Grid.RowDefinitions><RowDefinition Height="58"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <Border BorderBrush="{DynamicResource Border}" BorderThickness="0,0,0,1" Padding="27,10" Background="{DynamicResource Header}">
+    <DockPanel>
+     <local:MotionButton x:Name="Elevation" DockPanel.Dock="Right" Margin="0"/>
+     <ComboBox x:Name="LanguageMode" DockPanel.Dock="Right" Width="135" Margin="0,0,8,0" FontSize="13"/>
+     <ComboBox x:Name="ThemeMode" DockPanel.Dock="Right" Width="110" Margin="0,0,8,0" FontSize="13"/>
+     <TextBlock x:Name="Machine" VerticalAlignment="Center" FontSize="13" Foreground="{DynamicResource Muted}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+    </DockPanel>
+   </Border>
+   <ScrollViewer x:Name="Scroll" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel x:Name="Page" Margin="29,23,27,27">
+     <StackPanel.RenderTransform><TranslateTransform x:Name="PageOffset"/></StackPanel.RenderTransform>
+    </StackPanel>
+   </ScrollViewer>
+   <Border Grid.Row="2" BorderBrush="{DynamicResource Border}" BorderThickness="0,1,0,0" Padding="26,10" Background="{DynamicResource Header}">
+    <DockPanel>
+     <Grid x:Name="BusySpinner" DockPanel.Dock="Left" Width="16" Height="16" Margin="0,0,9,0" VerticalAlignment="Top" Visibility="Collapsed">
+      <Ellipse Stroke="{DynamicResource Border}" StrokeThickness="2"/>
+      <Path Stroke="{DynamicResource Green}" StrokeThickness="2" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+            Data="M 8,1 A 7,7 0 0 1 15,8" RenderTransformOrigin=".5,.5" Stretch="None">
+       <Path.RenderTransform><RotateTransform x:Name="SpinnerRotation"/></Path.RenderTransform>
+      </Path>
+     </Grid>
+     <local:StatusText x:Name="Status" FontSize="13" Foreground="{DynamicResource Muted}" AutomationProperties.LiveSetting="Polite"/>
+    </DockPanel>
+   </Border>
+  </Grid>
+ </Grid>
+</Window>
