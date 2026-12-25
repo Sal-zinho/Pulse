@@ -2,13 +2,18 @@
 
 # Pulse
 
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-blue) ![Beta](https://img.shields.io/badge/status-beta-orange) ![License](https://img.shields.io/badge/license-MIT-green) ![Tweaks](https://img.shields.io/badge/reversible%20tweaks-41-purple)
+
+> **Pulse is in beta.** Suggestions and bug reports are welcome in [GitHub Issues](https://github.com/Sal-zinho/Pulse/issues). If Pulse helped you, a star helps other Windows users find it. [Share on X](https://twitter.com/intent/tweet?text=Pulse%3A%20free%20open-source%20Windows%20utility%20with%20reversible%20tweaks%20and%20real%20FPS%20measurement&url=https%3A%2F%2Fgithub.com%2FSal-zinho%2FPulse)
+
+
 Free, open-source Windows 10/11 x64 system and gaming utility. Pulse offers a dashboard, reviewed and reversible Windows tweaks, per-game and routine profiles, local hardware and network diagnostics, cleanup tools, and measured FPS comparisons.
 
 > AI-assisted implementation: OpenAI Codex, at the user's direction.
 
 ## Download
 
-See [Releases](https://github.com/Sal-zinho/Pulse/releases) for `Pulse-Setup-1.2.1-x64.exe`. Review the installer SHA-256 and unsigned status in the release notes. The installer allows a custom folder, optional shortcuts, and standard per-user Windows uninstall. It preserves Pulse preferences and history on uninstall.
+See [Releases](https://github.com/Sal-zinho/Pulse/releases) for `Pulse-Setup-1.2.2-x64.exe`. Review the installer SHA-256 and unsigned status in the release notes. The installer allows a custom folder, optional shortcuts, and standard per-user Windows uninstall. It preserves Pulse preferences and history on uninstall.
 
 ## Features
 
